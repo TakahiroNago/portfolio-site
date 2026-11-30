@@ -715,7 +715,7 @@ export const ja: SiteContent = {
       id: 'secureflow',
       name: 'SecureFlow AI',
       category: 'Webアプリ',
-      badge: { label: 'MVP完成・AWS公開準備中', tone: 'progress' },
+      badge: { label: 'MVP完成', tone: 'progress' },
       short: 'AIが計画を提案し、人間の承認を経て実行する、組織向けセキュリティ管理プラットフォーム。',
       points: [
         'AIは提案のみ。ツール実行・DB・外部通信の権限を持たせない設計',
@@ -740,7 +740,7 @@ export const ja: SiteContent = {
         '業務内容の依頼文からAIがワークフロー（実行計画）を提案し、入力と出力の検査、人間による承認、実行前の再検証、改ざんを検出できる監査ログを経て実行するWebアプリケーションです。Laravel・PostgreSQL・Redis・Reactで実装し、要件定義で定めた15項目の完成条件を根拠付きで確認してMVPを完成させました。開発環境で動作し、AIは既定でモック、実行は模擬のみです（公開デモはありません。公開環境へ移行する前に満たす条件は設計書に整理しています）。2026年11月からAWSへの公開に向けた工程（本番用コンテナイメージ、TerraformによるVPC・ALB・EC2・CloudWatch・SNS・Budgetsの定義）に着手しています（未公開）。',
       meta: [
         { label: '役割', value: '個人開発（要件定義〜CI）' },
-        { label: '状態', value: 'MVP完成・AWS公開準備中（未公開）' },
+        { label: '状態', value: 'MVP完成（未公開）' },
         { label: '完成条件', value: '15項目を根拠付きで確認' },
         { label: '動作', value: '開発環境（AIは既定でモック、実行は模擬のみ）' },
       ],
