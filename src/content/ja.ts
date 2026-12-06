@@ -996,6 +996,13 @@ export const ja: SiteContent = {
     },
     {
       repository: 'tauri-apps/wry',
+      ref: 'PR #1954',
+      summary: 'macOSで親ビューの座標系が上下反転（flipped）している場合に WebView::bounds が誤った位置を返す問題を修正',
+      href: 'https://github.com/tauri-apps/wry/pull/1954',
+      badge: { label: 'マージ済み（2026.11.25）', tone: 'done' },
+    },
+    {
+      repository: 'tauri-apps/wry',
       ref: 'PR #1924',
       summary: 'WindowsでWM_SETFOCUS時のWebViewへのフォーカス移動を遅延させる修正',
       href: 'https://github.com/tauri-apps/wry/pull/1924',
