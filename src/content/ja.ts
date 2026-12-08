@@ -616,7 +616,6 @@ export const ja: SiteContent = {
       ],
       links: [
         { label: 'デモ（ブラウザ内変換）', short: 'デモ', href: 'https://svg.art-full-stack.com/' },
-        { label: 'AWS版（サーバー側変換）', short: 'AWS版', href: 'https://aws-svg.art-full-stack.com/' },
         { label: 'GitHub（Webフロントエンド）', short: 'GitHub（Web）', href: 'https://github.com/TakahiroNago/svg-web' },
         { label: 'GitHub（C++エンジン・API）', short: 'GitHub（エンジン）', href: 'https://github.com/TakahiroNago/svg-app' },
       ],
