@@ -583,7 +583,7 @@ export const ja: SiteContent = {
       name: 'SVG App',
       category: '画像処理 × Web',
       badge: { label: 'デモ公開中', tone: 'done' },
-      short: 'ラスター画像をSVGに変換するWebアプリ。C++の画像処理エンジンを、ブラウザ内変換とAWS上のサーバー変換の2方式で提供。',
+      short: 'ラスター画像をSVGに変換するWebアプリ。C++の画像処理エンジンを、ブラウザ内変換とサーバー側変換の2方式で実装。',
       points: [
         '同じC++エンジンをブラウザ（WebAssembly）とサーバー（gRPC）で共用',
         'ブラウザ内変換では画像をサーバーへ送信せず、Web Workerで処理',
@@ -594,7 +594,7 @@ export const ja: SiteContent = {
         'PNG・JPEG画像を指定した色数に減色し、色の領域と輪郭を抽出してSVG形式のベクター画像に変換します。C++20とOpenCVで実装した変換エンジンを、ブラウザ内のWebAssemblyと、Go REST APIからgRPC経由で呼び出すサーバー側の、2つの経路から利用できる構成にしています。',
       meta: [
         { label: '役割', value: '個人開発' },
-        { label: '公開', value: 'ブラウザ内変換版・AWS版のデモ' },
+        { label: '公開', value: 'ブラウザ内変換版のデモ（AWS版は公開終了）' },
         { label: '構成', value: 'C++エンジンをWebAssemblyとgRPCで共用' },
         { label: 'リポジトリ', value: 'Webフロントエンド・C++エンジン/APIの2つ' },
       ],
@@ -641,7 +641,7 @@ export const ja: SiteContent = {
             'React / TypeScript / Viteで実装',
             'ブラウザ内変換では、Web Worker上で変換処理を実行し、UIの処理と分離',
             'ブラウザ内変換では、画像をサーバーへ送信せずに処理',
-            'ビルド時の設定で変換方式を切り替え（Cloudflare Pages版はブラウザ内変換、AWS版はサーバー側変換）',
+            'ビルド時の設定で変換方式を切り替え（Cloudflare Pages版はブラウザ内変換、公開を終了したAWS版はサーバー側変換）',
             'サーバー側変換では画像の送信を画面上で明示し、APIのエラーをステータスごとに日本語で表示',
             'サーバー側変換では、GPS情報や撮影日時などのメタデータを送信前にブラウザで除去',
             '入力ファイルサイズの上限を設定し、400万画素を超える画像はブラウザで自動縮小して、その旨を画面に表示',
@@ -656,7 +656,7 @@ export const ja: SiteContent = {
           ],
         },
         {
-          title: 'インフラ・運用',
+          title: 'インフラ・運用（AWS版・公開終了）',
           items: [
             'AWS EC2上でDocker Composeによりサービスを管理',
             'ホスト側NginxでHTTPSを終端し、フロントエンドのNginxから /api/ をGo APIへ転送',
@@ -691,7 +691,7 @@ export const ja: SiteContent = {
           },
           {
             title: 'B. サーバー側変換',
-            description: 'AWS版（EC2）。画像はサーバーへ送信されます。',
+            description: '以前公開していたAWS版（EC2）の構成。画像はサーバーへ送信されます。',
             steps: [
               { label: 'ブラウザ', via: 'HTTPS' },
               { label: 'ホスト側Nginx', detail: 'EC2 / HTTPS終端' },
