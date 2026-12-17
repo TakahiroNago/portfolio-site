@@ -31,7 +31,7 @@ export const ja: SiteContent = {
     stats: [
       { value: '2年11か月', label: 'C/C++での実務（2023.10〜2026.08）。Rust（Tauri）は1年4か月' },
       { value: '約14秒 → 約3秒', label: '検査画像処理を短縮（C++からRustへ、概算）' },
-      { value: 'Tauri・wry・egui', label: 'OSSへのコード貢献、修正PRが各1件マージ（2026年11月）' },
+      { value: 'Tauri・wry・egui', label: 'OSSへのコード貢献、修正PRが計4件マージ（2026年11月）' },
       { value: 'crates.io', label: 'Rustライブラリllm-inspect v0.1.0 を公開' },
     ],
   },
@@ -50,7 +50,7 @@ export const ja: SiteContent = {
     oss: {
       eyebrow: '03 / Open Source',
       title: 'OSS活動',
-      lead: '業務や個人開発で遭遇した不具合の原因を特定し、上流へ報告・修正しています。状況は2026年11月時点です。',
+      lead: '業務や個人開発で遭遇した不具合の原因を特定し、上流へ報告・修正しています。状況は2026年12月時点です。',
     },
     skills: {
       eyebrow: '04 / Skills',
