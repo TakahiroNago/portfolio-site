@@ -31,7 +31,7 @@ export const ja: SiteContent = {
     stats: [
       { value: '2年11か月', label: 'C/C++での実務（2023.10〜2026.08）。Rust（Tauri）は1年4か月' },
       { value: '約14秒 → 約3秒', label: '検査画像処理を短縮（C++からRustへ、概算）' },
-      { value: 'Tauri・wry・egui', label: 'OSSへのコード貢献、修正PRが各1件マージ（2026年11月）' },
+      { value: 'Tauri・wry・egui', label: 'OSSへのコード貢献、修正PRが計4件マージ（2026年11月）' },
       { value: 'crates.io', label: 'Rustライブラリllm-inspect v0.1.0 を公開' },
     ],
   },
@@ -50,7 +50,7 @@ export const ja: SiteContent = {
     oss: {
       eyebrow: '03 / Open Source',
       title: 'OSS活動',
-      lead: '業務や個人開発で遭遇した不具合の原因を特定し、上流へ報告・修正しています。状況は2026年11月時点です。',
+      lead: '主にデスクトップアプリ関連のOSSで、不具合の再現と原因調査を行い、上流への報告や修正PRの提出をしています。既存のIssueへの対応も含みます。状況は2026年12月時点です。',
     },
     skills: {
       eyebrow: '04 / Skills',
@@ -1005,6 +1005,20 @@ export const ja: SiteContent = {
       ref: 'PR #1924',
       summary: 'WindowsでWM_SETFOCUS時のWebViewへのフォーカス移動を遅延させる修正',
       href: 'https://github.com/tauri-apps/wry/pull/1924',
+      badge: { label: 'レビュー中', tone: 'progress' },
+    },
+    {
+      repository: 'emilk/egui',
+      ref: 'PR #9319',
+      summary: 'Windowsでウィンドウのリサイズ中にIMEの変換が中断される問題の修正',
+      href: 'https://github.com/emilk/egui/pull/9319',
+      badge: { label: 'レビュー中', tone: 'progress' },
+    },
+    {
+      repository: 'rust-windowing/winit',
+      ref: 'PR #4921',
+      summary: 'Windowsで対応するキー入力がないWM_DEADCHARを受け取るとパニックする問題の修正（tauri-apps/tao #1448 と同じ修正をwinitに適用）',
+      href: 'https://github.com/rust-windowing/winit/pull/4921',
       badge: { label: 'レビュー中', tone: 'progress' },
     },
     {
