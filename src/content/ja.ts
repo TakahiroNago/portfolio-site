@@ -50,7 +50,7 @@ export const ja: SiteContent = {
     oss: {
       eyebrow: '03 / Open Source',
       title: 'OSS活動',
-      lead: '業務や個人開発で遭遇した不具合の原因を特定し、上流へ報告・修正しています。状況は2026年12月時点です。',
+      lead: '主にデスクトップアプリ関連のOSSで、不具合の再現と原因調査を行い、上流への報告や修正PRの提出をしています。既存のIssueへの対応も含みます。状況は2026年12月時点です。',
     },
     skills: {
       eyebrow: '04 / Skills',
