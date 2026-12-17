@@ -1008,6 +1008,20 @@ export const ja: SiteContent = {
       badge: { label: 'レビュー中', tone: 'progress' },
     },
     {
+      repository: 'emilk/egui',
+      ref: 'PR #9319',
+      summary: 'Windowsでウィンドウのリサイズ中にIMEの変換が中断される問題の修正',
+      href: 'https://github.com/emilk/egui/pull/9319',
+      badge: { label: 'レビュー中', tone: 'progress' },
+    },
+    {
+      repository: 'rust-windowing/winit',
+      ref: 'PR #4921',
+      summary: 'Windowsで対応するキー入力がないWM_DEADCHARを受け取るとパニックする問題の修正（tauri-apps/tao #1448 と同じ修正をwinitに適用）',
+      href: 'https://github.com/rust-windowing/winit/pull/4921',
+      badge: { label: 'レビュー中', tone: 'progress' },
+    },
+    {
       repository: 'MicrosoftEdge/WebView2Feedback',
       ref: 'Issue #5799',
       summary: '2つのWebView2ウィンドウを切り替えるとIMEの変換候補UIが画面左上へ外れる不具合を報告',
