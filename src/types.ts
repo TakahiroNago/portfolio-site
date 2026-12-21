@@ -125,13 +125,25 @@ export type WorkGroup = {
 }
 
 export type OssItem = {
-  /** 例: "tauri-apps/tauri" */
-  repository: string
   /** 例: "PR #16506" */
   ref: string
   summary: string
   href: string
+  /** tone は冒頭の件数の集計にも使う（done: マージ済み、progress: レビュー中、neutral: 報告済み・対応待ち） */
   badge: Badge
+}
+
+/** OSS活動をリポジトリごとにまとめたもの */
+export type OssRepository = {
+  /** 例: "tauri-apps/tauri" */
+  repository: string
+  items: OssItem[]
+}
+
+/** OSS活動の冒頭に置く件数の集計の文言。件数は oss の badge.tone から数える */
+export type OssSummaryLabels = Record<Badge['tone'], string> & {
+  /** 件数の単位（例: "件"） */
+  unit: string
 }
 
 /** スキルの項目。work は実務で使用（個人開発でも使用したものを含む）、それ以外は個人開発・学習で使用 */
@@ -167,7 +179,7 @@ export type SiteContent = {
   sections: {
     projects: SectionHeading & { otherTitle: string }
     experience: SectionHeading
-    oss: SectionHeading
+    oss: SectionHeading & { summary: OssSummaryLabels }
     skills: SectionHeading & { legendWork: string; legendPersonal: string }
   }
   labels: {
@@ -195,7 +207,7 @@ export type SiteContent = {
   featuredProjects: FeaturedProject[]
   otherProjects: OtherProject[]
   experience: WorkGroup[]
-  oss: OssItem[]
+  oss: OssRepository[]
   skills: SkillCategory[]
   cta: { title: string; sub: string; button: string }
   footer: string
