@@ -43,7 +43,7 @@ export function HomePage({ content }: Props) {
       <section id="oss" aria-labelledby="oss-heading" className={styles.band}>
         <div className={`container ${styles.stack}`}>
           <SectionHeading id="oss-heading" heading={sections.oss} />
-          <Oss items={content.oss} externalLabel={labels.externalLink} />
+          <Oss repositories={content.oss} summaryLabels={sections.oss.summary} externalLabel={labels.externalLink} />
         </div>
       </section>
 

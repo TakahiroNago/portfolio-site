@@ -51,6 +51,7 @@ export const ja: SiteContent = {
       eyebrow: '03 / Open Source',
       title: 'OSS活動',
       lead: '主にデスクトップアプリ関連のOSSで、不具合の再現と原因調査を行い、上流への報告や修正PRの提出をしています。既存のIssueへの対応も含みます。状況は2026年12月時点です。',
+      summary: { done: 'マージ済み', progress: 'レビュー中', neutral: '報告済み・対応待ち', unit: '件' },
     },
     skills: {
       eyebrow: '04 / Skills',
@@ -967,73 +968,93 @@ export const ja: SiteContent = {
   oss: [
     {
       repository: 'tauri-apps/tauri',
-      ref: 'PR #16506',
-      summary: 'MSIでのアップグレード時に、削除したデスクトップショートカットが再作成される問題を修正',
-      href: 'https://github.com/tauri-apps/tauri/pull/16506',
-      badge: { label: 'マージ済み（2026.11.12）', tone: 'done' },
+      items: [
+        {
+          ref: 'PR #16506',
+          summary: 'MSIでのアップグレード時に、削除したデスクトップショートカットが再作成される問題を修正',
+          href: 'https://github.com/tauri-apps/tauri/pull/16506',
+          badge: { label: 'マージ済み（2026.11.12）', tone: 'done' },
+        },
+      ],
     },
     {
       repository: 'tauri-apps/wry',
-      ref: 'PR #1935',
-      summary: 'WindowsでWebViewを閉じてもドロップターゲットの登録が解除されず、ドラッグ＆ドロップのハンドラーが解放されない問題を修正',
-      href: 'https://github.com/tauri-apps/wry/pull/1935',
-      badge: { label: 'マージ済み（2026.11.23）', tone: 'done' },
+      items: [
+        {
+          ref: 'PR #1935',
+          summary: 'WindowsでWebViewを閉じてもドロップターゲットの登録とドラッグ＆ドロップのハンドラーが残る問題を修正',
+          href: 'https://github.com/tauri-apps/wry/pull/1935',
+          badge: { label: 'マージ済み（2026.11.23）', tone: 'done' },
+        },
+        {
+          ref: 'PR #1952',
+          summary: 'set_bounds / bounds の座標の扱いをmacOSとLinuxで実測し、APIドキュメントに追記',
+          href: 'https://github.com/tauri-apps/wry/pull/1952',
+          badge: { label: 'マージ済み（2026.11.24）', tone: 'done' },
+        },
+        {
+          ref: 'PR #1954',
+          summary: 'macOSで親ビューの座標系が上下反転（flipped）のとき WebView::bounds が誤った位置を返す問題を修正',
+          href: 'https://github.com/tauri-apps/wry/pull/1954',
+          badge: { label: 'マージ済み（2026.11.25）', tone: 'done' },
+        },
+        {
+          ref: 'PR #1924',
+          summary: 'WindowsでWM_SETFOCUS時のWebViewへのフォーカス移動を遅延させる修正',
+          href: 'https://github.com/tauri-apps/wry/pull/1924',
+          badge: { label: 'レビュー中', tone: 'progress' },
+        },
+      ],
     },
     {
       repository: 'emilk/egui',
-      ref: 'PR #8849',
-      summary: 'システムフォントから全角英数字・CJK約物が欠落する問題を修正',
-      href: 'https://github.com/emilk/egui/pull/8849',
-      badge: { label: 'マージ済み（2026.11.23）', tone: 'done' },
-    },
-    {
-      repository: 'tauri-apps/wry',
-      ref: 'PR #1952',
-      summary: 'set_bounds / bounds の座標の扱いをmacOSとLinuxについて実測し、APIドキュメントに追記',
-      href: 'https://github.com/tauri-apps/wry/pull/1952',
-      badge: { label: 'マージ済み（2026.11.24）', tone: 'done' },
-    },
-    {
-      repository: 'tauri-apps/wry',
-      ref: 'PR #1954',
-      summary: 'macOSで親ビューの座標系が上下反転（flipped）している場合に WebView::bounds が誤った位置を返す問題を修正',
-      href: 'https://github.com/tauri-apps/wry/pull/1954',
-      badge: { label: 'マージ済み（2026.11.25）', tone: 'done' },
+      items: [
+        {
+          ref: 'PR #8849',
+          summary: 'システムフォントから全角英数字・CJK約物が欠落する問題を修正',
+          href: 'https://github.com/emilk/egui/pull/8849',
+          badge: { label: 'マージ済み（2026.11.23）', tone: 'done' },
+        },
+        {
+          ref: 'PR #9319',
+          summary: 'Windowsでウィンドウのリサイズ中にIMEの変換が中断される問題の修正',
+          href: 'https://github.com/emilk/egui/pull/9319',
+          badge: { label: 'レビュー中', tone: 'progress' },
+        },
+      ],
     },
     {
       repository: 'rust-windowing/winit',
-      ref: 'PR #4921',
-      summary: 'Windowsで対応するキー入力がないWM_DEADCHARを受け取るとパニックする問題を修正（tauri-apps/tao #1448 と同じ修正をwinitに適用）',
-      href: 'https://github.com/rust-windowing/winit/pull/4921',
-      badge: { label: 'マージ済み（2026.12.21）', tone: 'done' },
-    },
-    {
-      repository: 'tauri-apps/wry',
-      ref: 'PR #1924',
-      summary: 'WindowsでWM_SETFOCUS時のWebViewへのフォーカス移動を遅延させる修正',
-      href: 'https://github.com/tauri-apps/wry/pull/1924',
-      badge: { label: 'レビュー中', tone: 'progress' },
-    },
-    {
-      repository: 'emilk/egui',
-      ref: 'PR #9319',
-      summary: 'Windowsでウィンドウのリサイズ中にIMEの変換が中断される問題の修正',
-      href: 'https://github.com/emilk/egui/pull/9319',
-      badge: { label: 'レビュー中', tone: 'progress' },
+      items: [
+        {
+          ref: 'PR #4921',
+          summary: 'Windowsで対応するキー入力がないWM_DEADCHARを受け取るとパニックする問題を修正（tauri-apps/tao #1448 と同じ修正をwinitに適用）',
+          href: 'https://github.com/rust-windowing/winit/pull/4921',
+          badge: { label: 'マージ済み（2026.12.21）', tone: 'done' },
+        },
+      ],
     },
     {
       repository: 'tauri-apps/tao',
-      ref: 'PR #1485',
-      summary: 'Windowsでイベントループ内部のウィンドウにWM_CLOSEが送られると破棄され、イベントループが終了できなくなる問題の修正',
-      href: 'https://github.com/tauri-apps/tao/pull/1485',
-      badge: { label: 'レビュー中', tone: 'progress' },
+      items: [
+        {
+          ref: 'PR #1485',
+          summary: 'Windowsでイベントループ内部のウィンドウにWM_CLOSEが送られると破棄され、イベントループが終了できなくなる問題の修正',
+          href: 'https://github.com/tauri-apps/tao/pull/1485',
+          badge: { label: 'レビュー中', tone: 'progress' },
+        },
+      ],
     },
     {
       repository: 'MicrosoftEdge/WebView2Feedback',
-      ref: 'Issue #5799',
-      summary: '2つのWebView2ウィンドウを切り替えるとIMEの変換候補UIが画面左上へ外れる不具合を報告',
-      href: 'https://github.com/MicrosoftEdge/WebView2Feedback/issues/5799',
-      badge: { label: '報告済み・対応待ち', tone: 'neutral' },
+      items: [
+        {
+          ref: 'Issue #5799',
+          summary: '2つのWebView2ウィンドウを切り替えるとIMEの変換候補UIが画面左上へ外れる不具合を報告',
+          href: 'https://github.com/MicrosoftEdge/WebView2Feedback/issues/5799',
+          badge: { label: '報告済み・対応待ち', tone: 'neutral' },
+        },
+      ],
     },
   ],
   skills: [
