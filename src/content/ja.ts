@@ -31,7 +31,7 @@ export const ja: SiteContent = {
     stats: [
       { value: '2年11か月', label: 'C/C++での実務（2023.10〜2026.08）。Rust（Tauri）は1年4か月' },
       { value: '約14秒 → 約3秒', label: '検査画像処理を短縮（C++からRustへ、概算）' },
-      { value: 'Tauri・wry・egui', label: 'OSSへのコード貢献、修正PRが計4件マージ（2026年11月）' },
+      { value: 'Tauri・wry・egui・winit', label: 'OSSへのコード貢献、修正PRが計5件マージ（2026年12月）' },
       { value: 'crates.io', label: 'Rustライブラリllm-inspect v0.1.0 を公開' },
     ],
   },
@@ -1001,6 +1001,13 @@ export const ja: SiteContent = {
       badge: { label: 'マージ済み（2026.11.25）', tone: 'done' },
     },
     {
+      repository: 'rust-windowing/winit',
+      ref: 'PR #4921',
+      summary: 'Windowsで対応するキー入力がないWM_DEADCHARを受け取るとパニックする問題を修正（tauri-apps/tao #1448 と同じ修正をwinitに適用）',
+      href: 'https://github.com/rust-windowing/winit/pull/4921',
+      badge: { label: 'マージ済み（2026.12.21）', tone: 'done' },
+    },
+    {
       repository: 'tauri-apps/wry',
       ref: 'PR #1924',
       summary: 'WindowsでWM_SETFOCUS時のWebViewへのフォーカス移動を遅延させる修正',
@@ -1015,10 +1022,10 @@ export const ja: SiteContent = {
       badge: { label: 'レビュー中', tone: 'progress' },
     },
     {
-      repository: 'rust-windowing/winit',
-      ref: 'PR #4921',
-      summary: 'Windowsで対応するキー入力がないWM_DEADCHARを受け取るとパニックする問題の修正（tauri-apps/tao #1448 と同じ修正をwinitに適用）',
-      href: 'https://github.com/rust-windowing/winit/pull/4921',
+      repository: 'tauri-apps/tao',
+      ref: 'PR #1485',
+      summary: 'Windowsでイベントループ内部のウィンドウにWM_CLOSEが送られると破棄され、イベントループが終了できなくなる問題の修正',
+      href: 'https://github.com/tauri-apps/tao/pull/1485',
       badge: { label: 'レビュー中', tone: 'progress' },
     },
     {
