@@ -1041,7 +1041,7 @@ export const ja: SiteContent = {
           ref: 'PR #1485',
           summary: 'Windowsでイベントループ内部のウィンドウにWM_CLOSEが送られると破棄され、イベントループが終了できなくなる問題の修正',
           href: 'https://github.com/tauri-apps/tao/pull/1485',
-          badge: { label: 'レビュー中', tone: 'progress' },
+          badge: { label: 'マージ済み（2026.12.22）', tone: 'done' },
         },
       ],
     },
