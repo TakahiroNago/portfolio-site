@@ -31,7 +31,7 @@ export const ja: SiteContent = {
     stats: [
       { value: '2年11か月', label: 'C/C++での実務（2023.10〜2026.08）。Rust（Tauri）は1年4か月' },
       { value: '約14秒 → 約3秒', label: '検査画像処理を短縮（C++からRustへ、概算）' },
-      { value: 'Tauri・wry・egui・winit', label: 'OSSへのコード貢献、修正PRが計5件マージ（2026年12月）' },
+      { value: 'Tauri・wry・egui・winit・tao', label: 'OSSへのコード貢献、修正PRが計6件マージ（2026年12月）' },
       { value: 'crates.io', label: 'Rustライブラリllm-inspect v0.1.0 を公開' },
     ],
   },
@@ -1032,6 +1032,12 @@ export const ja: SiteContent = {
           href: 'https://github.com/rust-windowing/winit/pull/4921',
           badge: { label: 'マージ済み（2026.12.21）', tone: 'done' },
         },
+        {
+          ref: 'PR #4938',
+          summary: 'WindowsでWindow::surface_positionが常に(0, 0)を返す問題の修正',
+          href: 'https://github.com/rust-windowing/winit/pull/4938',
+          badge: { label: 'レビュー中', tone: 'progress' },
+        },
       ],
     },
     {
@@ -1042,6 +1048,17 @@ export const ja: SiteContent = {
           summary: 'Windowsでイベントループ内部のウィンドウにWM_CLOSEが送られると破棄され、イベントループが終了できなくなる問題の修正',
           href: 'https://github.com/tauri-apps/tao/pull/1485',
           badge: { label: 'マージ済み（2026.12.22）', tone: 'done' },
+        },
+      ],
+    },
+    {
+      repository: 'hoodie/notify-rust',
+      items: [
+        {
+          ref: 'Issue #300',
+          summary: 'Windowsで通知を表示するたびにハンドルが約3個残り、解放されない不具合（4.18.0以降）を計測結果とともに報告',
+          href: 'https://github.com/hoodie/notify-rust/issues/300',
+          badge: { label: '報告済み・対応待ち', tone: 'neutral' },
         },
       ],
     },
